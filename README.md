@@ -1,5 +1,3 @@
-# Academic-Courseworks
-
 # Academic Course Notes
 
 > Original notes, written from scratch across my coursework at East West University.
