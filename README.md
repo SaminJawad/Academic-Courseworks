@@ -22,7 +22,7 @@ Click any cover below to preview or download the full PDF.
 
 
 | | 
-|---|
+|:---:|
 | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Electronic%20Circuits%20[CSE%20251].pdf"><img src="Covers/CSE251_Cover.png" width="250"/></a> | 
 | CSE 251 |
 
@@ -31,7 +31,7 @@ Click any cover below to preview or download the full PDF.
 ## Mathematics
 
 | | | | |
-|---|---|---|---|
+|:---:|:---:|:---:|:---:|
 | [![MAT101](Covers/MAT101_Cover.png)]([link]) | [![MAT102](Covers/MAT102_Cover.png)]([link]) | [![MAT104](Covers/MAT104_Cover.png)]([link]) | [![MAT205](Covers/MAT104_Cover.png)]([link]) |
 | MAT 101 | MAT 102 | MAT 104 | MAT 205 |
 
@@ -41,7 +41,7 @@ Click any cover below to preview or download the full PDF.
 ## Physics & Statistics
 
 | | |
-|---|---|
+|:---:|:---:|
 | [![PHY109](Covers/PHY109_Cover.png)]([link]) | [![STA102](Covers/STA102_Cover.png)]([link]) |
 | PHY 109 | STA 102 |
 
@@ -50,7 +50,7 @@ Click any cover below to preview or download the full PDF.
 ## Business & Economics
 
 | | |
-|---|---|
+|:---:|:---:|
 | [![BUS231](Covers/BUS231_Cover.png)]([link]) |  <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf"><img src="Covers/ECO7101_Cover.png" width="250"/></a> |
 | BUS 231 | ECO 7101 |
 
