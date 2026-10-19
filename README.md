@@ -24,23 +24,20 @@ Click any cover below to preview or download the full PDF.
   <a href="[release-link]"><img src="Covers/CSE251_Cover.png" width="250"/></a>
 </p>
 
-**CSE 251 — Electronic Circuits**
-[one-line description of what the notes cover / what's distinct about them]
+| | 
+|---|
+| [![CSE251](Covers/CSE251_Cover.png)]([link]) | 
+| CSE 251 |
 
 ---
 
 ## Mathematics
 
-| | | |
-|---|---|---|
-| [![MAT101](Covers/MAT101_Cover.png)]([link]) | [![MAT102](Covers/MAT102_Cover.png)]([link]) | [![MAT104](Covers/MAT104_Cover.png)]([link]) |
-| MAT 101 | MAT 102 | MAT 104 |
+| | | | |
+|---|---|---|---|
+| [![MAT101](Covers/MAT101_Cover.png)]([link]) | [![MAT102](Covers/MAT102_Cover.png)]([link]) | [![MAT104](Covers/MAT104_Cover.png)]([link]) | [![MAT205](Covers/MAT104_Cover.png)]([link]) |
+| MAT 101 | MAT 102 | MAT 104 | MAT 205 |
 
-<p align="center">
-  <a href="[link]"><img src="Covers/MAT205_Cover.png" width="200"/></a>
-</p>
-
-**MAT 205** — [description]
 
 ---
 
