@@ -20,13 +20,10 @@ Click any cover below to preview or download the full PDF.
 
 ## Computer Science & Engineering
 
-<p align="center">
-  <a href="[release-link]"><img src="Covers/CSE251_Cover.png" width="250"/></a>
-</p>
 
 | | 
 |---|
-| [![CSE251](Covers/CSE251_Cover.png)]([link]) | 
+| <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Electronic%20Circuits%20[CSE%20251].pdf"><img src="Covers/CSE251_Cover.png" width="250"/></a> | 
 | CSE 251 |
 
 ---
@@ -54,7 +51,7 @@ Click any cover below to preview or download the full PDF.
 
 | | |
 |---|---|
-| [![BUS231](Covers/BUS231_Cover.png)]([link]) | [![ECO7101](Covers/ECO7101_Cover.png)](https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf) |
+| [![BUS231](Covers/BUS231_Cover.png)]([link]) |  <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf"><img src="Covers/ECO7101_Cover.png" width="250"/></a> |
 | BUS 231 | ECO 7101 |
 
 ---
