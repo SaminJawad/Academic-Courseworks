@@ -15,8 +15,7 @@ Full course notes across Computer Science, Mathematics, Physics, Statistics and 
 
 Click any cover below to preview or download the full PDF. <br>
 
-$\color{orange}{\it\text{If it shows }\bf\it\text{"Unable to render code block"}\it\text{, just download the PDF. This is just a GitHub render problem, not anything serious to worry.}}$
-
+<i>$\color{orange}{\it\text{If it shows }\bf\it\text{"Unable to render code block"}\it\text{, just download the PDF. This is just a GitHub render problem, not anything serious to worry.}}$</i>
 
 ---
 
