@@ -13,9 +13,11 @@ through peer-to-peer sharing.
 
 Full course notes across Computer Science, Mathematics, Physics, Statistics and Business — written to teach the concept clearly, not just to record it.
 
-Click any cover below to preview or download the full PDF. <br><br>
+Click any cover below to preview or download the full PDF. <br>
 
-$\color{orange}{\it\text{If it shows }\bf\text{"Unable to render code block"}\it\text{, just download the PDF. This is just a GitHub render problem, not anything serious to worry}}$
+$\color{orange}{\it\text{If it shows }\bf\it\text{"Unable to render code block"}\it\text{, just download the PDF. This is just a GitHub render problem, not anything serious to worry.}}$
+
+<br>
 
 ---
 
