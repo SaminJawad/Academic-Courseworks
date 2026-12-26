@@ -11,12 +11,13 @@ through peer-to-peer sharing.
 
 ## What Is This?
 
-Full course notes across Computer Science, Mathematics, Physics, Statistics, and 
-Business — written to teach the concept clearly, not just to record it.
+Full course notes across Computer Science, Mathematics, Physics, Statistics and Business — written to teach the concept clearly, not just to record it.
 
-Click any cover below to preview or download the full PDF.
+Click any cover below to preview or download the full PDF. <br><br>
+<i>If it shows <b>"Unable to render code block"</b>, just download the PDF. This is just a GitHub render problem, not anything serious to worry</i>
 
 ---
+
 
 ## Computer Science & Engineering
 
