@@ -21,10 +21,10 @@ Click any cover below to preview or download the full PDF.
 ## Computer Science & Engineering
 
 
-| | | | 
-|:---:|:---:|:---:|
-| <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Electronic%20Circuits%20[CSE%20251].pdf"><img src="Covers/CSE251_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Operating%20Systems%20[CSE%20325].pdf"><img src="Covers/CSE325_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Computer%20Networks%20[CSE%20405].pdf"><img src="Covers/CSE405_Cover.png" width="250"/></a> | 
-| CSE 251 | CSE 325 | CSE 405 |
+| | | | | 
+|:---:|:---:|:---:|:---:|
+| <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Electronic%20Circuits%20[CSE%20251].pdf"><img src="Covers/CSE251_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Statistics%20for%20Data%20Science%20[CSE%20303].pdf"><img src="Covers/CSE303_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Operating%20Systems%20[CSE%20325].pdf"><img src="Covers/CSE325_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Computer%20Networks%20[CSE%20405].pdf"><img src="Covers/CSE405_Cover.png" width="250"/></a> | 
+| CSE 251 | CSE 303 | CSE 325 | CSE 405 |
 
 ---
 
