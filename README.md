@@ -53,7 +53,7 @@ Click any cover below to preview or download the full PDF. <br>
 
 | | |
 |:---:|:---:|
-| [![BUS231](Covers/BUS231_Cover.png)]([link]) |  <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf"><img src="Covers/ECO7101_Cover.png" width="250"/></a> |
+| [![BUS231](Covers/BUS231_Cover.png)]([https://github.com/SaminJawad/Academic-Courseworks/blob/main/Business%20Communication%20[BUS%20231].pdf]) |  <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf"><img src="Covers/ECO7101_Cover.png" width="250"/></a> |
 | BUS 231 | ECO 7101 |
 
 ---
