@@ -19,42 +19,139 @@ Click any cover below to preview or download the full PDF. <br>
 
 ---
 
+<h2>Computer Science & Engineering</h2>
 
-## Computer Science & Engineering
+<table>
+  <tr>
+    <th align="center"></th>
+    <th align="center"></th>
+    <th align="center"></th>
+    <th align="center"></th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Electronic%20Circuits%20[CSE%20251].pdf">
+        <img src="Covers/CSE251_Cover.png" width="250" alt="CSE 251" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Statistics%20for%20Data%20Science%20[CSE%20303].pdf">
+        <img src="Covers/CSE303_Cover.png" width="250" alt="CSE 303" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Operating%20Systems%20[CSE%20325].pdf">
+        <img src="Covers/CSE325_Cover.png" width="250" alt="CSE 325" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Computer%20Networks%20[CSE%20405].pdf">
+        <img src="Covers/CSE405_Cover.png" width="250" alt="CSE 405" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>CSE 251</strong></td>
+    <td align="center"><strong>CSE 303</strong></td>
+    <td align="center"><strong>CSE 325</strong></td>
+    <td align="center"><strong>CSE 405</strong></td>
+  </tr>
+</table>
 
+<hr />
 
-| | | | | 
-|:---:|:---:|:---:|:---:|
-| <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Electronic%20Circuits%20[CSE%20251].pdf"><img src="Covers/CSE251_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Statistics%20for%20Data%20Science%20[CSE%20303].pdf"><img src="Covers/CSE303_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Operating%20Systems%20[CSE%20325].pdf"><img src="Covers/CSE325_Cover.png" width="250"/></a> | <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Computer%20Networks%20[CSE%20405].pdf"><img src="Covers/CSE405_Cover.png" width="250"/></a> | 
-| CSE 251 | CSE 303 | CSE 325 | CSE 405 |
+<h2>Mathematics</h2>
 
----
+<table>
+  <tr>
+    <th align="center"></th>
+    <th align="center"></th>
+    <th align="center"></th>
+    <th align="center"></th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="[link]">
+        <img src="Covers/MAT101_Cover.png" width="250" alt="MAT 101" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="[link]">
+        <img src="Covers/MAT102_Cover.png" width="250" alt="MAT 102" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="[link]">
+        <img src="Covers/MAT104_Cover.png" width="250" alt="MAT 104" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="[link]">
+        <img src="Covers/MAT104_Cover.png" width="250" alt="MAT 205" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>MAT 101</strong></td>
+    <td align="center"><strong>MAT 102</strong></td>
+    <td align="center"><strong>MAT 104</strong></td>
+    <td align="center"><strong>MAT 205</strong></td>
+  </tr>
+</table>
 
-## Mathematics
+<hr />
 
-| | | | |
-|:---:|:---:|:---:|:---:|
-| [![MAT101](Covers/MAT101_Cover.png)]([link]) | [![MAT102](Covers/MAT102_Cover.png)]([link]) | [![MAT104](Covers/MAT104_Cover.png)]([link]) | [![MAT205](Covers/MAT104_Cover.png)]([link]) |
-| MAT 101 | MAT 102 | MAT 104 | MAT 205 |
+<h2>Physics & Statistics</h2>
 
+<table>
+  <tr>
+    <th align="center"></th>
+    <th align="center"></th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="[link]">
+        <img src="Covers/PHY109_Cover.png" width="250" alt="PHY 109" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="[link]">
+        <img src="Covers/STA102_Cover.png" width="250" alt="STA 102" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>PHY 109</strong></td>
+    <td align="center"><strong>STA 102</strong></td>
+  </tr>
+</table>
 
----
+<hr />
 
-## Physics & Statistics
+<h2>Business & Economics</h2>
 
-| | |
-|:---:|:---:|
-| [![PHY109](Covers/PHY109_Cover.png)]([link]) | [![STA102](Covers/STA102_Cover.png)]([link]) |
-| PHY 109 | STA 102 |
-
----
-
-## Business & Economics
-
-| | |
-|:---:|:---:|
-| <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Business%20Communication%20[BUS%20231].pdf"><img src="Covers/BUS231_Cover.png" width="250"/></a> |  <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf"><img src="Covers/ECO7101_Cover.png" width="250"/></a> |
-| BUS 231 | ECO 7101 |
+<table>
+  <tr>
+    <th align="center"></th>
+    <th align="center"></th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Business%20Communication%20[BUS%20231].pdf">
+        <img src="Covers/BUS231_Cover.png" width="250" alt="BUS 231" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SaminJawad/Academic-Courseworks/blob/main/Principles%20of%20Microeconomics%20[Eco%207101].pdf">
+        <img src="Covers/ECO7101_Cover.png" width="250" alt="ECO 7101" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>BUS 231</strong></td>
+    <td align="center"><strong>ECO 7101</strong></td>
+  </tr>
+</table>
 
 ---
 
